@@ -1,5 +1,7 @@
 # Demo
 
+vercel deployed link: https://pinnacle-github-io.vercel.app/
+
 ## Video Demo
 https://drive.google.com/file/d/1k5efyx0dSlpReF9GPdTMyKfmhziRg7-n/view?usp=drive_link
 
