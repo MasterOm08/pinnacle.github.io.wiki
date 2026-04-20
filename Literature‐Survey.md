@@ -1,25 +1,29 @@
-Research Summary
-Gamification in Education (Deterding et al.)
-Shows improved engagement through rewards and levels.
-Digital Learning in Rural Areas
-Highlights accessibility challenges and need for localization.
-AI in Education
-Demonstrates adaptive learning benefits.
-🛠️ Existing Technologies
-LMS Platforms
-AI-based tutoring systems
-Mobile learning apps
+# Literature Survey
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Feature | Existing Systems | Proposed System
--- | -- | --
-Gamification | Limited | Strong
-Language Support | Low | High
-Rural Accessibility | Low | High
-Simplicity | Moderate | High
+## Research Papers / Articles
 
-</body></html><!--EndFragment-->
-</body>
-</html>
+1. Gamification in Education (Deterding et al.)  
+   Highlights how rewards and levels improve engagement.
+
+2. Digital Learning in Rural Areas  
+   Discusses accessibility challenges and need for localization.
+
+3. AI in Education  
+   Shows benefits of adaptive and personalized learning.
+
+
+## Existing Tools / Technologies
+
+- Learning Management Systems (LMS)  
+- AI-based tutoring platforms  
+- Mobile learning applications  
+
+
+## Comparison Table
+
+| Feature | Existing Systems | Proposed System |
+|--------|----------------|----------------|
+| Gamification | Limited | Strong |
+| Language Support | Low | High |
+| Rural Accessibility | Low | High |
+| Simplicity | Moderate | High |
