@@ -7,10 +7,10 @@ Gamified Learning Platform for Rural Education
 ## Team Members
 
 - Antriksha Jain – App ID 2409038 
-  GitHub: https://github.com/yourusername  
+  GitHub: https://github.com/Synthia2712
 
 - Omsankar Nadar – App ID 2406270
-  GitHub: https://github.com/member2  
+  GitHub: https://github.com/MasterOm08
 
 
 ## Guide / Faculty
